@@ -1,0 +1,206 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.teqruta"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permiso de Red para consumir APIs y Microservicios -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:5:5-67
+12-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:5:22-64
+13
+14    <!-- Permisos para Recursos Nativos -->
+15    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+15-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:8:5-79
+15-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:8:22-76
+16    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+16-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:9:5-81
+16-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:9:22-78
+17    <uses-permission android:name="android.permission.CAMERA" />
+17-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:10:5-65
+17-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:10:22-62
+18
+19    <uses-feature
+19-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:11:5-85
+20        android:name="android.hardware.camera"
+20-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:11:19-57
+21        android:required="false" />
+21-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:11:58-82
+22
+23    <permission
+23-->[androidx.core:core:1.12.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\ff81b98ce8b521fa1cd8c39b50dbef35\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+24        android:name="com.example.teqruta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+24-->[androidx.core:core:1.12.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\ff81b98ce8b521fa1cd8c39b50dbef35\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+25        android:protectionLevel="signature" />
+25-->[androidx.core:core:1.12.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\ff81b98ce8b521fa1cd8c39b50dbef35\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+26
+27    <uses-permission android:name="com.example.teqruta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+27-->[androidx.core:core:1.12.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\ff81b98ce8b521fa1cd8c39b50dbef35\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+27-->[androidx.core:core:1.12.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\ff81b98ce8b521fa1cd8c39b50dbef35\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+28
+29    <application
+29-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:13:5-40:19
+30        android:allowBackup="true"
+30-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:14:9-35
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.12.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\ff81b98ce8b521fa1cd8c39b50dbef35\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+34        android:icon="@mipmap/ic_launcher"
+34-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:15:9-43
+35        android:label="TeqRuta"
+35-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:16:9-32
+36        android:roundIcon="@mipmap/ic_launcher_round"
+36-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:17:9-54
+37        android:supportsRtl="true"
+37-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:18:9-35
+38        android:testOnly="true"
+39        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+39-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:19:9-72
+40        android:usesCleartextTraffic="true" >
+40-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:20:9-44
+41        <provider
+41-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:22:9-30:20
+42            android:name="androidx.core.content.FileProvider"
+42-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:23:13-62
+43            android:authorities="com.example.teqruta.fileprovider"
+43-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:24:13-67
+44            android:exported="false"
+44-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:25:13-37
+45            android:grantUriPermissions="true" >
+45-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:26:13-47
+46            <meta-data
+46-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:27:13-29:54
+47                android:name="android.support.FILE_PROVIDER_PATHS"
+47-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:28:17-67
+48                android:resource="@xml/file_paths" />
+48-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:29:17-51
+49        </provider>
+50
+51        <activity
+51-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:32:9-39:20
+52            android:name="com.example.teqruta.MainActivity"
+52-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:33:13-60
+53            android:exported="true" >
+53-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:34:13-36
+54            <intent-filter>
+54-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:35:13-38:29
+55                <action android:name="android.intent.action.MAIN" />
+55-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:36:17-69
+55-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:36:25-66
+56
+57                <category android:name="android.intent.category.LAUNCHER" />
+57-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:37:17-77
+57-->C:\Users\cmill\Downloads\TeqRuta_DSY1105-main\app\src\main\AndroidManifest.xml:37:27-74
+58            </intent-filter>
+59        </activity>
+60        <activity
+60-->[androidx.compose.ui:ui-tooling-android:1.6.6] C:\Users\cmill\.gradle\caches\9.6.0\transforms\fcd1cf8ad604f316d8fa93a338628c7f\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
+61            android:name="androidx.compose.ui.tooling.PreviewActivity"
+61-->[androidx.compose.ui:ui-tooling-android:1.6.6] C:\Users\cmill\.gradle\caches\9.6.0\transforms\fcd1cf8ad604f316d8fa93a338628c7f\transformed\jetified-ui-tooling-release\AndroidManifest.xml:24:13-71
+62            android:exported="true" />
+62-->[androidx.compose.ui:ui-tooling-android:1.6.6] C:\Users\cmill\.gradle\caches\9.6.0\transforms\fcd1cf8ad604f316d8fa93a338628c7f\transformed\jetified-ui-tooling-release\AndroidManifest.xml:25:13-36
+63        <activity
+63-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\bb56481f1b66d8ead0faa6cb6dec95e0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:20:9-22:45
+64            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+64-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\bb56481f1b66d8ead0faa6cb6dec95e0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:20:19-85
+65            android:exported="false"
+65-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\bb56481f1b66d8ead0faa6cb6dec95e0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:22:19-43
+66            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+66-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\bb56481f1b66d8ead0faa6cb6dec95e0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:21:19-78
+67
+68        <meta-data
+68-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\64850a474e2d607f8f847cd90ee20662\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+69            android:name="com.google.android.gms.version"
+69-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\64850a474e2d607f8f847cd90ee20662\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+70            android:value="@integer/google_play_services_version" />
+70-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\64850a474e2d607f8f847cd90ee20662\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+71
+72        <provider
+72-->[androidx.emoji2:emoji2:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\2ba75e63ea9c571048df5bb3f9a391cf\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+73            android:name="androidx.startup.InitializationProvider"
+73-->[androidx.emoji2:emoji2:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\2ba75e63ea9c571048df5bb3f9a391cf\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+74            android:authorities="com.example.teqruta.androidx-startup"
+74-->[androidx.emoji2:emoji2:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\2ba75e63ea9c571048df5bb3f9a391cf\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+75            android:exported="false" >
+75-->[androidx.emoji2:emoji2:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\2ba75e63ea9c571048df5bb3f9a391cf\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+76            <meta-data
+76-->[androidx.emoji2:emoji2:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\2ba75e63ea9c571048df5bb3f9a391cf\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+77-->[androidx.emoji2:emoji2:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\2ba75e63ea9c571048df5bb3f9a391cf\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+78                android:value="androidx.startup" />
+78-->[androidx.emoji2:emoji2:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\2ba75e63ea9c571048df5bb3f9a391cf\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\c90df560b0db5caab82b3a528964cd2f\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+80-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\c90df560b0db5caab82b3a528964cd2f\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+81                android:value="androidx.startup" />
+81-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\c90df560b0db5caab82b3a528964cd2f\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+84                android:value="androidx.startup" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+85        </provider>
+86
+87        <activity
+87-->[androidx.compose.ui:ui-test-manifest:1.6.6] C:\Users\cmill\.gradle\caches\9.6.0\transforms\7bb9b4b45b2366fc094d448e272f01e0\transformed\jetified-ui-test-manifest-1.6.6\AndroidManifest.xml:23:9-25:39
+88            android:name="androidx.activity.ComponentActivity"
+88-->[androidx.compose.ui:ui-test-manifest:1.6.6] C:\Users\cmill\.gradle\caches\9.6.0\transforms\7bb9b4b45b2366fc094d448e272f01e0\transformed\jetified-ui-test-manifest-1.6.6\AndroidManifest.xml:24:13-63
+89            android:exported="true" />
+89-->[androidx.compose.ui:ui-test-manifest:1.6.6] C:\Users\cmill\.gradle\caches\9.6.0\transforms\7bb9b4b45b2366fc094d448e272f01e0\transformed\jetified-ui-test-manifest-1.6.6\AndroidManifest.xml:25:13-36
+90
+91        <service
+91-->[androidx.room:room-runtime:2.6.1] C:\Users\cmill\.gradle\caches\9.6.0\transforms\cdeb9697a09885a5d37c68349010126b\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+92            android:name="androidx.room.MultiInstanceInvalidationService"
+92-->[androidx.room:room-runtime:2.6.1] C:\Users\cmill\.gradle\caches\9.6.0\transforms\cdeb9697a09885a5d37c68349010126b\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+93            android:directBootAware="true"
+93-->[androidx.room:room-runtime:2.6.1] C:\Users\cmill\.gradle\caches\9.6.0\transforms\cdeb9697a09885a5d37c68349010126b\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+94            android:exported="false" />
+94-->[androidx.room:room-runtime:2.6.1] C:\Users\cmill\.gradle\caches\9.6.0\transforms\cdeb9697a09885a5d37c68349010126b\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+95
+96        <receiver
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+97            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+98            android:directBootAware="false"
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+99            android:enabled="true"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+100            android:exported="true"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+101            android:permission="android.permission.DUMP" >
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+102            <intent-filter>
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+103                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+104            </intent-filter>
+105            <intent-filter>
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+106                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+107            </intent-filter>
+108            <intent-filter>
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+109                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+110            </intent-filter>
+111            <intent-filter>
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+112                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\cmill\.gradle\caches\9.6.0\transforms\dae3a5ebe8e751aacdee87960fcf9532\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+113            </intent-filter>
+114        </receiver>
+115    </application>
+116
+117</manifest>
